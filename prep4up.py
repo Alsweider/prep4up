@@ -3,7 +3,7 @@
 # Author: Alsweider
 # -----------------------------------------------------------
 
-__version__ = "0.0.2"
+__version__ = "0.0.3"
 
 import sys
 import subprocess
@@ -55,8 +55,9 @@ pyautogui.click(*scale(180, 415))
 time.sleep(2)
 
 # Step 3: Maximise screenshot manager (Doubleclick on upper edge of the window. Skip this if it already is max.)
-pyautogui.doubleClick(*scale(890, 21))
-time.sleep(2)
+# Remove the '#' in these 2 lines and adjust the coordinates to the upper edge of the opened screenshot manager: 
+# pyautogui.doubleClick(*scale(890, 21))
+# time.sleep(2)
 
 # Step 4: Open game list
 pyautogui.click(*scale(231, 75))
@@ -95,6 +96,9 @@ time.sleep(1)
 # Step 10: Click Share on Steam 
 pyautogui.click(*scale(1767, 723))
 time.sleep(1)
+
+# Step 11: Move cursor to "Upload" button
+pyautogui.moveTo(*scale(1182, 605))
 
 #Done
 print("I trust you are capable of pressing the final button with your own hands.")
