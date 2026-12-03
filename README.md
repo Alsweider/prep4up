@@ -13,10 +13,10 @@ Important: The x/y coordinates in the script are based on a screen resolution of
 It may also be necessary to adjust the pauses between the individual steps, as slower systems may not have the required element ready to be clicked in time. Depending on the number of screenshots, the loading time of the screenshot manager can vary significantly.
 
 The script assumes the following: 
-- Steam has been freshly launched and is maximised.
-- When the Screenshot Manager was last used, its window was maximised. (If not, remove the "#" comments to activate step 3 and adjust the coordinates to the upper edge of the window.)
-- The screenshot manager is not open.
-- The most recent screenshot is available locally in the screenshot folder, but has not yet been uploaded.
+1. Steam has been freshly launched and is maximised.
+2. When the Screenshot Manager was last used, its window was maximised. (If not, remove the "#" comments to activate step 3 and adjust the coordinates to the upper edge of the window.)
+3. The screenshot manager is not open.
+4. The most recent screenshot is available locally in the screenshot folder, but has not yet been uploaded.
 
 ## Requirements
 - [Python](https://www.python.org) 3.10 or newer
